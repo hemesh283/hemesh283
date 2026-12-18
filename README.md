@@ -18,7 +18,6 @@ I like building software for messy, real-world problems, and understanding every
 | [**Naviator**](https://github.com/hemesh283/Naviator) | Keeps your position moving on Android when GPS disappears, using phone motion sensors, a Kalman filter and an on-device ML model | Kotlin, Jetpack Compose, PyTorch, ONNX |
 | [**FairGram**](https://github.com/hemesh283/fairgram) | A shared gold ledger for jewellers and karigars: one transaction, two parties, one mutually acknowledged record | Flutter, Supabase, PostgreSQL |
 | [**Product Catalog API**](https://github.com/hemesh283/Product-Catalog-API) | A production-style REST API with JWT auth, admin roles, caching, rate limiting and an nginx/Apache reverse proxy | FastAPI, PostgreSQL, Docker, Nginx |
-| [**TrueDeg**](https://github.com/hemesh283/TrueDeg) | Predicts F1 tyre degradation with a physics baseline plus an ML residual model, with a live race-replay dashboard | Python, LightGBM, FastAPI, React |
 
 ---
 
